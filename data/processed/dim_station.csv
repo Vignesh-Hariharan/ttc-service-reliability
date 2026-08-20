@@ -1,0 +1,73 @@
+station,display_name,lines_served,is_interchange,is_real_station
+BATHURST,Bathurst,BD,false,true
+BAY,Bay,BD,false,true
+BAYVIEW,Bayview,SHP,false,true
+BESSARION,Bessarion,SHP,false,true
+BLOOR-YONGE,Bloor-Yonge,BD|YU,true,true
+BROADVIEW,Broadview,BD,false,true
+CASTLE FRANK,Castle Frank,BD,false,true
+CHESTER,Chester,BD,false,true
+CHRISTIE,Christie,BD,false,true
+COLLEGE,College,YU,false,true
+COXWELL,Coxwell,BD,false,true
+DAVISVILLE,Davisville,YU,false,true
+DON MILLS,Don Mills,SHP,false,true
+DONLANDS,Donlands,BD,false,true
+DOWNSVIEW PARK,Downsview Park,YU,false,true
+DUFFERIN,Dufferin,BD,false,true
+DUNDAS,TMU (formerly Dundas),YU,false,true
+DUNDAS WEST,Dundas West,BD,false,true
+DUPONT,Dupont,YU,false,true
+EGLINTON,Eglinton,YU,false,true
+EGLINTON WEST,Cedarvale (formerly Eglinton West),YU,false,true
+FINCH,Finch,YU,false,true
+FINCH WEST,Finch West,YU,false,true
+GLENCAIRN,Glencairn,YU,false,true
+GREENWOOD,Greenwood,BD,false,true
+HIGH PARK,High Park,BD,false,true
+HIGHWAY 407,Highway 407,YU,false,true
+ISLINGTON,Islington,BD,false,true
+JANE,Jane,BD,false,true
+KEELE,Keele,BD,false,true
+KENNEDY,Kennedy,BD,false,true
+KING,King,YU,false,true
+KIPLING,Kipling,BD,false,true
+LANSDOWNE,Lansdowne,BD,false,true
+LAWRENCE,Lawrence,YU,false,true
+LAWRENCE WEST,Lawrence West,YU,false,true
+LESLIE,Leslie,SHP,false,true
+MAIN STREET,Main Street,BD,false,true
+MUSEUM,Museum,YU,false,true
+NORTH YORK CENTRE,North York Centre,YU,false,true
+OLD MILL,Old Mill,BD,false,true
+OSGOODE,Osgoode,YU,false,true
+OSSINGTON,Ossington,BD,false,true
+PAPE,Pape,BD,false,true
+PIONEER VILLAGE,Pioneer Village,YU,false,true
+QUEEN,Queen,YU,false,true
+QUEENS PARK,Queens Park,YU,false,true
+ROSEDALE,Rosedale,YU,false,true
+ROYAL YORK,Royal York,BD,false,true
+RUNNYMEDE,Runnymede,BD,false,true
+SHEPPARD WEST,Sheppard West,YU,false,true
+SHEPPARD-YONGE,Sheppard-Yonge,SHP|YU,true,true
+SHERBOURNE,Sherbourne,BD,false,true
+SPADINA,Spadina,BD|YU,true,true
+ST ANDREW,St Andrew,YU,false,true
+ST CLAIR,St Clair,YU,false,true
+ST CLAIR WEST,St Clair West,YU,false,true
+ST GEORGE,St George,BD|YU,true,true
+ST PATRICK,St Patrick,YU,false,true
+SUMMERHILL,Summerhill,YU,false,true
+SYSTEM-WIDE,System-Wide,N/A,false,false
+UNION,Union,YU,false,true
+UNMAPPED,Unmapped,N/A,false,false
+VAUGHAN METROPOLITAN CENTRE,Vaughan Metropolitan Centre,YU,false,true
+VICTORIA PARK,Victoria Park,BD,false,true
+WARDEN,Warden,BD,false,true
+WELLESLEY,Wellesley,YU,false,true
+WILSON,Wilson,YU,false,true
+WOODBINE,Woodbine,BD,false,true
+YORK MILLS,York Mills,YU,false,true
+YORK UNIVERSITY,York University,YU,false,true
+YORKDALE,Yorkdale,YU,false,true

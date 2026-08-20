@@ -1,0 +1,18 @@
+# Raw downloads — refetch with pipeline/fetch_data.py
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Tableau
+*.twb.bak
+*.hyper
+.tableau/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
