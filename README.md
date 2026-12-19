@@ -2,11 +2,10 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
-[![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627.svg)](https://public.tableau.com/app/profile/vignesh.hariharan4351/vizzes)
 [![Data](https://img.shields.io/badge/Data-City%20of%20Toronto%20Open%20Data-004B87.svg)](https://open.toronto.ca/dataset/ttc-subway-delay-data/)
 
 Analysis of every logged TTC subway delay from January 2025 to June 2026 —
-40,656 incidents across Lines 1, 2 and 4. The published feed is raw operational
+40,491 incidents across Lines 1, 2 and 4. The published feed is raw operational
 entry data; this repo cleans it into a star schema and answers one question:
 **what actually causes subway delay, and when?**
 
@@ -23,7 +22,7 @@ equipment failure:
 | Cause | Delay minutes | Share |
 | --- | ---: | ---: |
 | Disorderly patron | 11,227 | 9.9% |
-| Injured/ill customer — medical aid | 7,732 | 6.8% |
+| Injured/ill customer — medical aid refused | 7,732 | 6.8% |
 | Security — other | 5,904 | 5.2% |
 | Unauthorized at track level | 5,847 | 5.2% |
 | Injured/ill customer — transported | 5,443 | 4.8% |
@@ -104,12 +103,8 @@ python3 pipeline/fetch_data.py     # download from City of Toronto Open Data
 python3 pipeline/clean_delays.py   # build the star schema into data/processed
 ```
 
-No credentials required — the City of Toronto CKAN API is open.
-
-## Dashboard
-
-Build specification, calculated fields and layout:
-[docs/tableau_build_spec.md](docs/tableau_build_spec.md).
+No credentials required — the City of Toronto CKAN API is open. The city
+refreshes the feed monthly, so a rerun also picks up months after June 2026.
 
 ## Source
 
