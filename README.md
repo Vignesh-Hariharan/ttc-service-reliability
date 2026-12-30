@@ -106,9 +106,14 @@ python3 pipeline/clean_delays.py   # build the star schema into data/processed
 No credentials required — the City of Toronto CKAN API is open. The city
 refreshes the feed monthly, so a rerun also picks up months after June 2026.
 
-## Source
+## Source and licence
 
 [TTC Subway Delay Data](https://open.toronto.ca/dataset/ttc-subway-delay-data/),
-City of Toronto Open Data, published under the
-[Open Government Licence – Toronto](https://open.toronto.ca/open-data-license/).
-Code in this repository is MIT licensed; the data is not.
+City of Toronto Open Data.
+
+Contains information licensed under the
+[Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/).
+The tables in `data/processed/` are cleaned and reshaped versions of that data. The
+City of Toronto and the TTC do not endorse this analysis.
+
+Code in this repository is MIT licensed (see [LICENSE](LICENSE)); the data is not.
