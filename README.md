@@ -98,6 +98,8 @@ excluded without re-running the pipeline.
 
 ## Run it
 
+Python 3.10 or newer, standard library only; there is nothing to install.
+
 ```bash
 python3 pipeline/fetch_data.py     # download from City of Toronto Open Data
 python3 pipeline/clean_delays.py   # build the star schema into data/processed
